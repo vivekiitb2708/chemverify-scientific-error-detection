@@ -19,7 +19,7 @@ def main() -> int:
     args = parser.parse_args()
     command = ['node', str(ROOT/'scripts'/'report.js')]
     try:
-        completed = subprocess.run(command, cwd=ROOT, check=True, capture_output=True, text=True)
+        completed = subprocess.run(command, cwd=ROOT, check=True, capture_output=True, text=True, encoding='utf-8')
     except (OSError, subprocess.CalledProcessError) as exc:
         print(f'Unable to run verification engine: {exc}', file=sys.stderr)
         return 1
