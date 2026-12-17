@@ -1,0 +1,27 @@
+[
+  {
+    "mode": "equation",
+    "input": "H2 + O2 -> H2O",
+    "expected": "error"
+  },
+  {
+    "mode": "equation",
+    "input": "2H2 + O2 -> 2H2O",
+    "expected": "pass"
+  },
+  {
+    "mode": "ph",
+    "input": "0.001, 4",
+    "expected": "error"
+  },
+  {
+    "mode": "molarity",
+    "input": "0.5, 2, 0.25",
+    "expected": "pass"
+  },
+  {
+    "mode": "gibbs",
+    "input": "-10, 300, 20, -4",
+    "expected": "error"
+  }
+]

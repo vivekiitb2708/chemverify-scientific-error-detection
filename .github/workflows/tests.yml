@@ -1,0 +1,29 @@
+name: ChemVerify validation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    name: JS tests and CLI report (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Chemistry checks and dataset assertions
+        run: node tests/test.js
+      - name: Generate reproducible JSON report
+        run: python evaluator.py --output report.json
+      - name: Verify expected synthetic outcomes
+        run: python -c "import json; d=json.load(open('report.json')); assert d['summary']=={'total':48,'errors':15,'passes':33,'reviews':0}"

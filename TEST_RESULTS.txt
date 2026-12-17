@@ -1,0 +1,6 @@
+ChemVerify local regression run — 2026-12-17
+Command: node tests/test.js
+Result: 25 test assertions/groups passed; dataset cases: 48, injected errors: 15.
+Expected CLI summary: total=48, errors=15, passes=33, reviews=0.
+These are deterministic, generated, synthetic cases, not real-model results.
+Run GitHub Actions after upload for independent CI confirmation.

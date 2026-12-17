@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PH-001",
+    "domain": "Acid-base",
+    "mode": "ph",
+    "input": "0.0001, 4",
+    "label": "Hydrogen-ion activity and claimed pH",
+    "injected_error": false,
+    "explanation": "For idealized hydrogen-ion activity a(H+), pH = -log10(a). Activity is dimensionless."
+  },
+  {
+    "id": "PH-002",
+    "domain": "Acid-base",
+    "mode": "ph",
+    "input": "0.1, 1",
+    "label": "Hydrogen-ion activity and claimed pH",
+    "injected_error": false,
+    "explanation": "For idealized hydrogen-ion activity a(H+), pH = -log10(a). Activity is dimensionless."
+  },
+  {
+    "id": "PH-003",
+    "domain": "Acid-base",
+    "mode": "ph",
+    "input": "1e-06, 6",
+    "label": "Hydrogen-ion activity and claimed pH",
+    "injected_error": false,
+    "explanation": "For idealized hydrogen-ion activity a(H+), pH = -log10(a). Activity is dimensionless."
+  },
+  {
+    "id": "PH-004",
+    "domain": "Acid-base",
+    "mode": "ph",
+    "input": "1e-06, 7",
+    "label": "Hydrogen-ion activity and claimed pH",
+    "injected_error": true,
+    "explanation": "For idealized hydrogen-ion activity a(H+), pH = -log10(a). Activity is dimensionless."
+  },
+  {
+    "id": "PH-005",
+    "domain": "Acid-base",
+    "mode": "ph",
+    "input": "0.1, 1",
+    "label": "Hydrogen-ion activity and claimed pH",
+    "injected_error": false,
+    "explanation": "For idealized hydrogen-ion activity a(H+), pH = -log10(a). Activity is dimensionless."
+  },
+  {
+    "id": "PH-006",
+    "domain": "Acid-base",
+    "mode": "ph",
+    "input": "1e-08, 8",
+    "label": "Hydrogen-ion activity and claimed pH",
+    "injected_error": false,
+    "explanation": "For idealized hydrogen-ion activity a(H+), pH = -log10(a). Activity is dimensionless."
+  },
+  {
+    "id": "PH-007",
+    "domain": "Acid-base",
+    "mode": "ph",
+    "input": "0.001, 3",
+    "label": "Hydrogen-ion activity and claimed pH",
+    "injected_error": false,
+    "explanation": "For idealized hydrogen-ion activity a(H+), pH = -log10(a). Activity is dimensionless."
+  },
+  {
+    "id": "PH-008",
+    "domain": "Acid-base",
+    "mode": "ph",
+    "input": "1e-07, 8",
+    "label": "Hydrogen-ion activity and claimed pH",
+    "injected_error": true,
+    "explanation": "For idealized hydrogen-ion activity a(H+), pH = -log10(a). Activity is dimensionless."
+  },
+  {
+    "id": "PH-009",
+    "domain": "Acid-base",
+    "mode": "ph",
+    "input": "1e-08, 8",
+    "label": "Hydrogen-ion activity and claimed pH",
+    "injected_error": false,
+    "explanation": "For idealized hydrogen-ion activity a(H+), pH = -log10(a). Activity is dimensionless."
+  },
+  {
+    "id": "PH-010",
+    "domain": "Acid-base",
+    "mode": "ph",
+    "input": "1e-06, 6",
+    "label": "Hydrogen-ion activity and claimed pH",
+    "injected_error": false,
+    "explanation": "For idealized hydrogen-ion activity a(H+), pH = -log10(a). Activity is dimensionless."
+  },
+  {
+    "id": "PH-011",
+    "domain": "Acid-base",
+    "mode": "ph",
+    "input": "1e-05, 5",
+    "label": "Hydrogen-ion activity and claimed pH",
+    "injected_error": false,
+    "explanation": "For idealized hydrogen-ion activity a(H+), pH = -log10(a). Activity is dimensionless."
+  },
+  {
+    "id": "PH-012",
+    "domain": "Acid-base",
+    "mode": "ph",
+    "input": "1e-08, 9",
+    "label": "Hydrogen-ion activity and claimed pH",
+    "injected_error": true,
+    "explanation": "For idealized hydrogen-ion activity a(H+), pH = -log10(a). Activity is dimensionless."
+  },
+  {
+    "id": "MOL-001",
+    "domain": "Solutions",
+    "mode": "molarity",
+    "input": "0.3, 0.25, 1.2",
+    "label": "Amount (mol), volume (L), claimed molarity",
+    "injected_error": false,
+    "explanation": "Molar concentration = amount of solute (mol) / volume of solution (L)."
+  },
+  {
+    "id": "MOL-002",
+    "domain": "Solutions",
+    "mode": "molarity",
+    "input": "0.2, 2, 0.1",
+    "label": "Amount (mol), volume (L), claimed molarity",
+    "injected_error": false,
+    "explanation": "Molar concentration = amount of solute (mol) / volume of solution (L)."
+  },
+  {
+    "id": "MOL-003",
+    "domain": "Solutions",
+    "mode": "molarity",
+    "input": "1.5, 3, 0.5",
+    "label": "Amount (mol), volume (L), claimed molarity",
+    "injected_error": false,
+    "explanation": "Molar concentration = amount of solute (mol) / volume of solution (L)."
+  },
+  {
+    "id": "MOL-004",
+    "domain": "Solutions",
+    "mode": "molarity",
+    "input": "1.9, 1.75, 1.83571",
+    "label": "Amount (mol), volume (L), claimed molarity",
+    "injected_error": true,
+    "explanation": "Molar concentration = amount of solute (mol) / volume of solution (L)."
+  },
+  {
+    "id": "MOL-005",
+    "domain": "Solutions",
+    "mode": "molarity",
+    "input": "1.7, 1.5, 1.13333",
+    "label": "Amount (mol), volume (L), claimed molarity",
+    "injected_error": false,
+    "explanation": "Molar concentration = amount of solute (mol) / volume of solution (L)."
+  },
+  {
+    "id": "MOL-006",
+    "domain": "Solutions",
+    "mode": "molarity",
+    "input": "0.2, 1.5, 0.133333",
+    "label": "Amount (mol), volume (L), claimed molarity",
+    "injected_error": false,
+    "explanation": "Molar concentration = amount of solute (mol) / volume of solution (L)."
+  },
+  {
+    "id": "MOL-007",
+    "domain": "Solutions",
+    "mode": "molarity",
+    "input": "1.8, 2.25, 0.8",
+    "label": "Amount (mol), volume (L), claimed molarity",
+    "injected_error": false,
+    "explanation": "Molar concentration = amount of solute (mol) / volume of solution (L)."
+  },
+  {
+    "id": "MOL-008",
+    "domain": "Solutions",
+    "mode": "molarity",
+    "input": "2, 0.25, 8.75",
+    "label": "Amount (mol), volume (L), claimed molarity",
+    "injected_error": true,
+    "explanation": "Molar concentration = amount of solute (mol) / volume of solution (L)."
+  },
+  {
+    "id": "MOL-009",
+    "domain": "Solutions",
+    "mode": "molarity",
+    "input": "1.3, 2.5, 0.52",
+    "label": "Amount (mol), volume (L), claimed molarity",
+    "injected_error": false,
+    "explanation": "Molar concentration = amount of solute (mol) / volume of solution (L)."
+  },
+  {
+    "id": "MOL-010",
+    "domain": "Solutions",
+    "mode": "molarity",
+    "input": "0.2, 0.75, 0.266667",
+    "label": "Amount (mol), volume (L), claimed molarity",
+    "injected_error": false,
+    "explanation": "Molar concentration = amount of solute (mol) / volume of solution (L)."
+  },
+  {
+    "id": "MOL-011",
+    "domain": "Solutions",
+    "mode": "molarity",
+    "input": "1.1, 2.75, 0.4",
+    "label": "Amount (mol), volume (L), claimed molarity",
+    "injected_error": false,
+    "explanation": "Molar concentration = amount of solute (mol) / volume of solution (L)."
+  },
+  {
+    "id": "MOL-012",
+    "domain": "Solutions",
+    "mode": "molarity",
+    "input": "0.4, 0.25, 2.35",
+    "label": "Amount (mol), volume (L), claimed molarity",
+    "injected_error": true,
+    "explanation": "Molar concentration = amount of solute (mol) / volume of solution (L)."
+  },
+  {
+    "id": "GIB-001",
+    "domain": "Thermodynamics",
+    "mode": "gibbs",
+    "input": "-36, 363, 62, -58.506",
+    "label": "\u0394H kJ/mol, T K, \u0394S J/(mol K), claimed \u0394G kJ/mol",
+    "injected_error": false,
+    "explanation": "\u0394G = \u0394H \u2212 T\u0394S, with J converted to kJ. This check alone cannot establish spontaneity under all conditions."
+  },
+  {
+    "id": "GIB-002",
+    "domain": "Thermodynamics",
+    "mode": "gibbs",
+    "input": "-6, 411, -6, -3.534",
+    "label": "\u0394H kJ/mol, T K, \u0394S J/(mol K), claimed \u0394G kJ/mol",
+    "injected_error": false,
+    "explanation": "\u0394G = \u0394H \u2212 T\u0394S, with J converted to kJ. This check alone cannot establish spontaneity under all conditions."
+  },
+  {
+    "id": "GIB-003",
+    "domain": "Thermodynamics",
+    "mode": "gibbs",
+    "input": "-10, 339, -44, 4.916",
+    "label": "\u0394H kJ/mol, T K, \u0394S J/(mol K), claimed \u0394G kJ/mol",
+    "injected_error": false,
+    "explanation": "\u0394G = \u0394H \u2212 T\u0394S, with J converted to kJ. This check alone cannot establish spontaneity under all conditions."
+  },
+  {
+    "id": "GIB-004",
+    "domain": "Thermodynamics",
+    "mode": "gibbs",
+    "input": "-36, 327, -64, -5.072",
+    "label": "\u0394H kJ/mol, T K, \u0394S J/(mol K), claimed \u0394G kJ/mol",
+    "injected_error": true,
+    "explanation": "\u0394G = \u0394H \u2212 T\u0394S, with J converted to kJ. This check alone cannot establish spontaneity under all conditions."
+  },
+  {
+    "id": "GIB-005",
+    "domain": "Thermodynamics",
+    "mode": "gibbs",
+    "input": "-35, 273, 69, -53.837",
+    "label": "\u0394H kJ/mol, T K, \u0394S J/(mol K), claimed \u0394G kJ/mol",
+    "injected_error": false,
+    "explanation": "\u0394G = \u0394H \u2212 T\u0394S, with J converted to kJ. This check alone cannot establish spontaneity under all conditions."
+  },
+  {
+    "id": "GIB-006",
+    "domain": "Thermodynamics",
+    "mode": "gibbs",
+    "input": "-50, 367, -53, -30.549",
+    "label": "\u0394H kJ/mol, T K, \u0394S J/(mol K), claimed \u0394G kJ/mol",
+    "injected_error": false,
+    "explanation": "\u0394G = \u0394H \u2212 T\u0394S, with J converted to kJ. This check alone cannot establish spontaneity under all conditions."
+  },
+  {
+    "id": "GIB-007",
+    "domain": "Thermodynamics",
+    "mode": "gibbs",
+    "input": "-32, 353, 78, -59.534",
+    "label": "\u0394H kJ/mol, T K, \u0394S J/(mol K), claimed \u0394G kJ/mol",
+    "injected_error": false,
+    "explanation": "\u0394G = \u0394H \u2212 T\u0394S, with J converted to kJ. This check alone cannot establish spontaneity under all conditions."
+  },
+  {
+    "id": "GIB-008",
+    "domain": "Thermodynamics",
+    "mode": "gibbs",
+    "input": "-56, 400, -55, -24",
+    "label": "\u0394H kJ/mol, T K, \u0394S J/(mol K), claimed \u0394G kJ/mol",
+    "injected_error": true,
+    "explanation": "\u0394G = \u0394H \u2212 T\u0394S, with J converted to kJ. This check alone cannot establish spontaneity under all conditions."
+  },
+  {
+    "id": "GIB-009",
+    "domain": "Thermodynamics",
+    "mode": "gibbs",
+    "input": "-37, 340, 24, -45.16",
+    "label": "\u0394H kJ/mol, T K, \u0394S J/(mol K), claimed \u0394G kJ/mol",
+    "injected_error": false,
+    "explanation": "\u0394G = \u0394H \u2212 T\u0394S, with J converted to kJ. This check alone cannot establish spontaneity under all conditions."
+  },
+  {
+    "id": "GIB-010",
+    "domain": "Thermodynamics",
+    "mode": "gibbs",
+    "input": "-6, 354, -39, 7.806",
+    "label": "\u0394H kJ/mol, T K, \u0394S J/(mol K), claimed \u0394G kJ/mol",
+    "injected_error": false,
+    "explanation": "\u0394G = \u0394H \u2212 T\u0394S, with J converted to kJ. This check alone cannot establish spontaneity under all conditions."
+  },
+  {
+    "id": "GIB-011",
+    "domain": "Thermodynamics",
+    "mode": "gibbs",
+    "input": "-13, 271, -24, -6.496",
+    "label": "\u0394H kJ/mol, T K, \u0394S J/(mol K), claimed \u0394G kJ/mol",
+    "injected_error": false,
+    "explanation": "\u0394G = \u0394H \u2212 T\u0394S, with J converted to kJ. This check alone cannot establish spontaneity under all conditions."
+  },
+  {
+    "id": "GIB-012",
+    "domain": "Thermodynamics",
+    "mode": "gibbs",
+    "input": "-53, 293, 72, -64.096",
+    "label": "\u0394H kJ/mol, T K, \u0394S J/(mol K), claimed \u0394G kJ/mol",
+    "injected_error": true,
+    "explanation": "\u0394G = \u0394H \u2212 T\u0394S, with J converted to kJ. This check alone cannot establish spontaneity under all conditions."
+  },
+  {
+    "id": "BAL-001",
+    "domain": "Stoichiometry",
+    "mode": "equation",
+    "input": "2H2 + O2 -> 2H2O",
+    "label": "Claimed balanced chemical reaction",
+    "injected_error": false,
+    "explanation": "Conservation of atoms requires matching element counts on both sides; balanced does not imply feasible."
+  },
+  {
+    "id": "BAL-002",
+    "domain": "Stoichiometry",
+    "mode": "equation",
+    "input": "H2 + O2 -> H2O",
+    "label": "Claimed balanced chemical reaction",
+    "injected_error": true,
+    "explanation": "Conservation of atoms requires matching element counts on both sides; balanced does not imply feasible."
+  },
+  {
+    "id": "BAL-003",
+    "domain": "Stoichiometry",
+    "mode": "equation",
+    "input": "2CO + O2 -> 2CO2",
+    "label": "Claimed balanced chemical reaction",
+    "injected_error": false,
+    "explanation": "Conservation of atoms requires matching element counts on both sides; balanced does not imply feasible."
+  },
+  {
+    "id": "BAL-004",
+    "domain": "Stoichiometry",
+    "mode": "equation",
+    "input": "CO + O2 -> CO2",
+    "label": "Claimed balanced chemical reaction",
+    "injected_error": true,
+    "explanation": "Conservation of atoms requires matching element counts on both sides; balanced does not imply feasible."
+  },
+  {
+    "id": "BAL-005",
+    "domain": "Stoichiometry",
+    "mode": "equation",
+    "input": "CH4 + 2O2 -> CO2 + 2H2O",
+    "label": "Claimed balanced chemical reaction",
+    "injected_error": false,
+    "explanation": "Conservation of atoms requires matching element counts on both sides; balanced does not imply feasible."
+  },
+  {
+    "id": "BAL-006",
+    "domain": "Stoichiometry",
+    "mode": "equation",
+    "input": "CH4 + O2 -> CO2 + H2O",
+    "label": "Claimed balanced chemical reaction",
+    "injected_error": true,
+    "explanation": "Conservation of atoms requires matching element counts on both sides; balanced does not imply feasible."
+  },
+  {
+    "id": "BAL-007",
+    "domain": "Stoichiometry",
+    "mode": "equation",
+    "input": "N2 + 3H2 -> 2NH3",
+    "label": "Claimed balanced chemical reaction",
+    "injected_error": false,
+    "explanation": "Conservation of atoms requires matching element counts on both sides; balanced does not imply feasible."
+  },
+  {
+    "id": "BAL-008",
+    "domain": "Stoichiometry",
+    "mode": "equation",
+    "input": "N2 + H2 -> NH3",
+    "label": "Claimed balanced chemical reaction",
+    "injected_error": true,
+    "explanation": "Conservation of atoms requires matching element counts on both sides; balanced does not imply feasible."
+  },
+  {
+    "id": "BAL-009",
+    "domain": "Stoichiometry",
+    "mode": "equation",
+    "input": "2Na + Cl2 -> 2NaCl",
+    "label": "Claimed balanced chemical reaction",
+    "injected_error": false,
+    "explanation": "Conservation of atoms requires matching element counts on both sides; balanced does not imply feasible."
+  },
+  {
+    "id": "BAL-010",
+    "domain": "Stoichiometry",
+    "mode": "equation",
+    "input": "Na + Cl2 -> NaCl",
+    "label": "Claimed balanced chemical reaction",
+    "injected_error": true,
+    "explanation": "Conservation of atoms requires matching element counts on both sides; balanced does not imply feasible."
+  },
+  {
+    "id": "BAL-011",
+    "domain": "Stoichiometry",
+    "mode": "equation",
+    "input": "2H2O2 -> 2H2O + O2",
+    "label": "Claimed balanced chemical reaction",
+    "injected_error": false,
+    "explanation": "Conservation of atoms requires matching element counts on both sides; balanced does not imply feasible."
+  },
+  {
+    "id": "BAL-012",
+    "domain": "Stoichiometry",
+    "mode": "equation",
+    "input": "H2O2 -> H2O + O2",
+    "label": "Claimed balanced chemical reaction",
+    "injected_error": true,
+    "explanation": "Conservation of atoms requires matching element counts on both sides; balanced does not imply feasible."
+  }
+]
